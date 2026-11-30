@@ -55,5 +55,5 @@ WORKDIR ${SERVER_PATH}
 EXPOSE 19132/udp
 
 # RUN
-ENTRYPOINT ["/mcpe/script/docker-entrypoint.sh"]
+ENTRYPOINT ["sh", "/mcpe/script/docker-entrypoint.sh"]
 CMD ["/mcpe/server/bedrock_server"]
