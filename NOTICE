@@ -1,0 +1,5 @@
+Minecraft Suda Edition (server setup)
+Based on LomotHo/minecraft-bedrock (Apache License 2.0).
+Changes: Thai README, local-build docker-compose, low-resource config sample, removed upstream CI workflows and docs.
+Minecraft is a trademark of Mojang AB. This project is not affiliated with Mojang or Microsoft.
+The Bedrock Dedicated Server is downloaded from Mojang's official site at build time.

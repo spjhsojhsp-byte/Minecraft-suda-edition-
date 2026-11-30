@@ -1,0 +1,6 @@
+# ค่าแนะนำสำหรับเครื่องแรงน้อย (คัดลอกค่าเหล่านี้ไปแทนใน data/server.properties)
+view-distance=6
+tick-distance=4
+max-threads=2
+player-idle-timeout=30
+max-players=10

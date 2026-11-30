@@ -1,0 +1,13 @@
+version: '3'
+
+services:
+  mcpe:
+    container_name: suda-mcpe
+    build: .
+    ports:
+      - 19132:19132/udp
+    volumes:
+      - ./data:/data
+    restart: always
+    stdin_open: true
+    tty: true
